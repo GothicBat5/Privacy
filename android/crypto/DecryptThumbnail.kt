@@ -13,18 +13,17 @@ import javax.inject.Inject
 
 @ExperimentalCoroutinesApi
 class DecryptThumbnail @Inject constructor(private val getLink: GetLink,
-    private val getContentKey: GetContentKey,
-    private val decryptData: DecryptData,
-) {
+    private val getContentKey: GetContentKey, private val decryptData: DecryptData,) 
+{
 
-    suspend operator fun invoke(fileId: FileId,
-        inputStream: InputStream,
-    ): Result<ByteArray> = coRunCatching {
+    suspend operator fun invoke(fileId: FileId,inputStream: InputStream,): Result<ByteArray> = coRunCatching 
+    {
         val file = getLink(fileId).toResult().getOrThrow()
         val nodeKey = getContentKey(file).getOrThrow()
-        inputStream.use {
-            decryptData(
-                decryptKey = nodeKey.decryptKey.keyHolder,
+        
+        inputStream.use 
+        {
+            decryptData(decryptKey = nodeKey.decryptKey.keyHolder,
                 keyPacket = nodeKey.encryptedKeyPacket,
                 data = inputStream.readBytes(),
             ).getOrThrow()
