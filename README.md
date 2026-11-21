@@ -10,24 +10,6 @@
 
 <br/><br/>
 
-![E2EE](https://img.shields.io/badge/E2EE-by%20default-00ff9c?style=for-the-badge&logo=letsencrypt&logoColor=black&labelColor=0d1117)
-![Privacy by Design](https://img.shields.io/badge/Privacy-by%20Design-0a2a1f?style=for-the-badge&logo=protonvpn&logoColor=00ff9c&labelColor=0d1117)
-![Open Source](https://img.shields.io/badge/Research-Open%20Source-238636?style=for-the-badge&logo=opensourceinitiative&logoColor=white&labelColor=0d1117)
-![Purpose](https://img.shields.io/badge/Purpose-Educational-8957e5?style=for-the-badge&labelColor=0d1117)
-
-![Last Commit](https://img.shields.io/github/last-commit/GothicBat5/Privacy?style=flat-square&color=00ff9c&labelColor=0d1117)
-![Stars](https://img.shields.io/github/stars/GothicBat5/Privacy?style=flat-square&color=00ff9c&labelColor=0d1117)
-![Status](https://img.shields.io/badge/status-researching-orange?style=flat-square&labelColor=0d1117)
-
-<p>
-  <a href="#-about">About</a> •
-  <a href="#-research-topics">Topics</a> •
-  <a href="#-how-e2ee-works">E2EE Flow</a> •
-  <a href="#-threat-modeling">Threat Model</a> •
-  <a href="#-reading-list">Reading</a> •
-  <a href="#-disclaimer">Disclaimer</a>
-</p>
-
 </div>
 
 ---
@@ -157,15 +139,13 @@ A starting point for further study:
 >
 > When appropriate, **open-source projects and publicly accessible data** are used to study any referenced concepts.
 
-Nothing here is legal or security advice, and it isn't a substitute for a professional audit. Never roll your own crypto in production. 🙂
+Nothing here is legal or security advice, and it isn't a substitute for a professional audit. Never roll your own crypto in production. 
 
 ---
 
 <div align="center">
 
-**Privacy by default. Always.** 
-
-⭐ Star the repo if you believe privacy should be the default.
+**Privacy by default.** 
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00ff9c,50:0a2a1f,100:0d1117&height=120&section=footer&reversal=true" alt="Footer wave" width="100%"/>
 
