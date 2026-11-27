@@ -14,7 +14,7 @@ A **personal research project** on the design and implementation of contemporary
 
 The objective is to investigate the **practical architectures, security models, and implementation strategies** used by applications that put **end-to-end security and user privacy first**.
 
-> 🕶️ *Privacy isn't about having something to hide. It's about having something to protect.*
+> *Privacy isn't about having something to hide. It's about having something to protect.*
 
 <table>
   <tr>
