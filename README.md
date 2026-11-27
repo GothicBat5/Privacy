@@ -4,12 +4,6 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:0a2a1f,100:00ff9c&height=240&section=header&text=PRIVACY&fontSize=80&fontColor=00ff9c&animation=twinkling&fontAlignY=40&desc=Yes%20to%20Privacy%20by%20default.&descAlignY=65&descSize=20&descColor=c9d1d9" alt="Privacy banner" width="100%"/>
 
-<a href="https://github.com/GothicBat5/Privacy">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00FF9C&center=true&vCenter=true&width=640&lines=%24+gpg+--encrypt+--armor+everything;Zero+trust.+Zero+tracking.+Zero+excuses.;Encrypt+by+default.+Collect+nothing.;Privacy+is+a+feature%2C+not+a+setting." alt="Typing animation" />
-</a>
-
-<br/><br/>
-
 </div>
 
 ---
@@ -25,17 +19,14 @@ The objective is to investigate the **practical architectures, security models, 
 <table>
   <tr>
     <td width="33%" valign="top" align="center">
-      <h3>🏗️</h3>
       <b>Architectures</b><br/>
       <sub>How privacy-first systems are structured end to end</sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <h3>🛡️</h3>
       <b>Security Models</b><br/>
       <sub>Threat models, trust boundaries, and guarantees</sub>
     </td>
     <td width="33%" valign="top" align="center">
-      <h3>⚙️</h3>
       <b>Implementation</b><br/>
       <sub>Real strategies used in the wild, studied openly</sub>
     </td>
@@ -71,7 +62,7 @@ A simplified mental model of end-to-end encrypted messaging:
 sequenceDiagram
     autonumber
     participant A as 👤 Alice
-    participant S as 🖥️ Server (untrusted)
+    participant S as 🖥️ The Server (untrusted)
     participant B as 👤 Bob
 
     A->>S: Publish public key
